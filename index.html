@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#06090f" />
+  <meta name="description" content="Mr.snow — Red Team Offensive Arsenal. A bilingual directory and local arsenal manager for authorized security testing." />
+  <title>Mr.snow — Red Team Offensive Arsenal</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="mobile-menu-button icon-button" id="menuButton" aria-label="Open navigation"><span class="menu-glyph">☰</span></button>
+        <a class="brand" href="./" aria-label="Mr.snow home"><span class="brand-logo"><img src="./mark.svg" alt="" width="34" height="34"></span><span class="brand-name">Mr<span class="brand-dot">.</span>snow<span class="brand-prompt">&gt;_</span></span></a>
+        <span class="top-divider"></span><span class="top-context"><span class="context-pulse"></span><span data-i18n="dashboard">Tactical dashboard</span></span>
+      </div>
+      <div class="topbar-actions"><span class="connection-status"><span class="status-dot"></span><span data-i18n="live">LOCAL ARSENAL ACTIVE</span></span><button class="language-toggle" id="languageToggle" aria-label="Switch language">عربي <span aria-hidden="true">◎</span></button><span class="user-mark" aria-label="Personal workspace">MS</span></div>
+    </header>
+    <div class="workspace" id="workspace">
+      <aside class="sidebar" id="sidebar"><div class="mobile-drawer-head"><span class="eyebrow" data-i18n="categories">OPERATIONAL PHASES</span><button class="icon-button" id="closeMenu" aria-label="Close navigation">×</button></div><div class="nav-label" data-i18n="categories">OPERATIONAL PHASES</div><nav class="category-nav" id="categoryNav" aria-label="Operational phases"></nav><div class="sidebar-bottom"><div class="scope-card"><div class="scope-icon">◇</div><div><strong data-i18n="authorizedOnly">AUTHORIZED USE ONLY</strong><span>Scope first. Always.</span></div><div class="scope-edge"></div></div><div class="sidebar-foot"><span class="foot-snow">❄</span><span>MR.SNOW <i>v1.0.0</i></span><span class="foot-sep">·</span><span>LOCAL MODE</span></div></div></aside>
+      <button class="drawer-backdrop" id="drawerBackdrop" aria-label="Close navigation" hidden></button>
+      <main class="main-content">
+        <section class="hero-panel"><div class="hero-halo" aria-hidden="true"></div><div class="hero-orbit" aria-hidden="true"></div><div class="hero-copy"><div class="hero-kicker"><span class="kicker-line"></span><span data-i18n="made">BUILT FOR THE ENGAGEMENT</span></div><h1><span data-i18n="arsenal">Red Team Offensive Arsenal</span><span class="title-period">.</span></h1><p><span data-i18n="directorySub">Curated tools for authorized security testing</span><span class="hero-sub-dot"> //</span></p></div><div class="hero-graphic" aria-hidden="true"><div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div><div class="hero-core"><img src="./mark.svg" width="70" height="70" alt=""></div><span class="hero-cross cross-a">+</span><span class="hero-cross cross-b">+</span><span class="hero-index">01<span> / 12</span></span><span class="hero-radar"></span></div><div class="hero-stats" id="heroStats"></div></section>
+        <div class="toolbar"><div class="toolbar-heading"><div class="view-mark">⌕</div><div><h2 id="viewTitle">All tools</h2><p><span class="result-count" id="resultCount">75</span> <span data-i18n="showing">tools in the arsenal</span></p></div></div><div class="toolbar-actions"><div class="search-wrap"><span class="search-icon">⌕</span><input id="searchInput" type="search" placeholder="Search tools, categories, use cases…" aria-label="Search tools"><kbd>Ctrl K</kbd></div><select id="sortSelect" class="sort-select" aria-label="Sort results"><option value="name">Name A–Z</option><option value="category">Category</option><option value="price">Pricing model</option></select><button class="button-primary" id="addToolButton"><span>＋</span><span data-i18n="add">Add tool</span></button></div></div>
+        <section class="filter-panel" aria-label="Filters"><div class="filter-heading"><span>☷</span><span data-i18n="tune">Tune your results</span><span class="filter-heading-rule"></span></div><div class="filter-group price-group"><span class="filter-label" data-i18n="pricing">Pricing model</span><div class="filter-options" id="pricingOptions"></div></div><div class="filter-group"><span class="filter-label" data-i18n="platform">Platform</span><div class="select-wrap"><select id="platformSelect" aria-label="Platform"><option value="All">All platforms</option><option>Linux/Kali</option><option>Windows</option><option>macOS</option><option>Web/SaaS</option></select><span>⌄</span></div></div><div class="filter-group"><span class="filter-label" data-i18n="skill">Skill level</span><div class="select-wrap"><select id="levelSelect" aria-label="Skill level"><option value="All">All levels</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select><span>⌄</span></div></div><div class="filter-tail"><span class="filter-active-dot"></span><span data-i18n="results">RESULTS</span><button class="reset-button" id="resetFilters">Reset filters</button></div></section>
+        <div class="catalog-meta"><div class="catalog-path"><span>ARSENAL</span><span>›</span><span class="path-current" id="catalogPath">ALL PHASES</span><span class="meta-count" id="metaCount">75 / 75</span></div><div class="catalog-tools"><span class="catalog-live"><span></span>INDEX ONLINE</span><button class="icon-button subtle" id="exportButton" title="Export JSON" aria-label="Export JSON">⇩</button><button class="icon-button subtle" id="importButton" title="Import JSON" aria-label="Import JSON">⇧</button><input id="importFile" type="file" accept="application/json,.json" hidden></div></div>
+        <div class="tool-grid" id="toolGrid"></div><div class="empty-state" id="emptyState" hidden><div class="empty-mark">⌕</div><h3 id="emptyTitle">No tools match these filters</h3><p id="emptyText">Try adjusting a filter, choosing a different phase, or changing your search.</p><div class="empty-actions"><button class="button-secondary" id="emptyReset">Reset filters</button></div></div>
+        <footer class="main-footer"><div class="footer-left"><span class="footer-signal"></span><span data-i18n="authorized">Mr.snow — Built for Authorized Security Testing &amp; Educational Purposes Only.</span></div><div class="footer-right"><span>MR.SNOW <b>///</b> FIELD MANUAL</span><span>2025—26</span></div></footer>
+      </main>
+    </div>
+  </div>
+  <div id="modalRoot"></div><div id="toastRoot" aria-live="polite"></div>
+  <script src="./data.js"></script><script src="./app.js"></script>
+</body>
+</html>
